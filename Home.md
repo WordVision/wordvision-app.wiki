@@ -25,13 +25,27 @@ uri: 739275474951.dkr.ecr.us-east-1.amazonaws.com/wordvision
 
 In order to push to a private repo, you need to accomplish the following:
 - AWS CLI installed and setup
-  - install AWS CLI by following this guide [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+  - Install AWS CLI by following this guide [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
   - Once AWS CLI is installed, run `aws configure` to configure the cli with our wordvision credentials found in our `wordvision_credentials.txt`
     ```
-
-
+    $ aws configure
+    AWS Access Key ID [None]: <refer to our credentials file>
+    AWS Secret Access Key [None]: <refer to our credentials file>
+    Default region name [None]: us-east-1
+    Default output format [None]: json
     ```
+  - AWS CLI is now setup
 
-- docker installed and setup
+- Docker installed and setup
+  - Ensure AWS CLI is setup
+  - install docker from [https://www.docker.com/](https://www.docker.com/)
+  - Login to ECR from docker by running the following command
+    ```
+    aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 739275474951.dkr.ecr.us-east-1.amazonaws.com
+    ```
+  - Docker is now setup
+
+You can now push to our private repo using docker.  
+Follow the steps from this guide to do so: [https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html#cli-push-image](https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html#cli-push-image)
 
 
