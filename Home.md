@@ -45,7 +45,6 @@ In order to push to a private repo, you need to accomplish the following:
     ```
   - Docker is now setup
 
-You can now push to our private repo using docker.  
-Follow the steps from this guide to do so: [https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html#cli-push-image](https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html#cli-push-image)
+You can now push to our private repo using docker. Follow the steps from this guide to do so: [https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html#cli-push-image](https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html#cli-push-image)
 
 
