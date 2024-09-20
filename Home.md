@@ -16,6 +16,28 @@ Perform the following steps when working on an assigned task:
 
 This ensures that everyone is able to track the the status of tasks and reduces the chance of merge conflicts. This also helps to ensure that code is peer-reviewed first before merging into the main branch. 
 
+## AWS CLI Setup
+
+  - Install AWS CLI by following this guide [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+  - Once AWS CLI is installed, run `aws configure` to configure the cli with our wordvision credentials found in our `wordvision_credentials.txt`
+    ```
+    $ aws configure
+    AWS Access Key ID [None]: <refer to our credentials file>
+    AWS Secret Access Key [None]: <refer to our credentials file>
+    Default region name [None]: us-east-1
+    Default output format [None]: json
+    ```
+  - AWS CLI is now setup
+
+## How to login wordvision user via command-line
+
+If you want to test any of the authenticated endpoints, you need the id token for a logged-in user.
+In order to log into a user and get their tokens, you can run this command using the AWS CLI. (replace \<user email\> and \<password\> with the actual email and password) NOTE: AWS CLI must be setup before you can run this.
+
+```
+aws cognito-idp initiate-auth --auth-flow USER_PASSWORD_AUTH --client-id 5nlgr8qrqjocvvg9o2sfrqnr5r --auth-parameters USERNAME=<user email>,PASSWORD=<password>
+```
+
 ## Amazon Elastic Container Registry (ECR)
 
 AWS ECR is a service that allows us to create public/private repositories where we can store our docker containers online; otherwise known as container registries.
