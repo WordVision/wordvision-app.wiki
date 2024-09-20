@@ -3,6 +3,19 @@
 ## Locating Project Credentials
 Any important project credentials will be stored in `wordvision_credentials.txt` in our PRJ666 Team 1 folder
 
+## Task Workflow
+
+Perform the following steps when working on an assigned task:
+
+1. Move task to "In Progress"
+2. Create a development branch based on the task. Use the format `<issue no.>-<task name in all lowercase with words separated by dash>` when creating the branch name (Example: `100-sample-task`). Link this development branch to your task.
+3. Make changes to the branch.
+4. When you are done, create a pull request with at least one person to review and move task to "Ready for Review".
+5. Once approved, the one who creates the pull request should merge the commit.
+6. Once merged with no conflicts, delete the branch and move task to "Done"
+
+This ensures that everyone is able to track the the status of tasks and reduces the chance of merge conflicts. This also helps to ensure that code is peer-reviewed first before merging into the main branch. 
+
 ## Amazon Elastic Container Registry (ECR)
 
 AWS ECR is a service that allows us to create public/private repositories where we can store our docker containers online; otherwise known as container registries.
