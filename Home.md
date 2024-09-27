@@ -8,7 +8,10 @@ Any important project credentials will be stored in `wordvision_credentials.txt`
 Perform the following steps when working on an assigned task:
 
 1. Move task to "In Progress"
-2. Create a development branch based on the task. Use the format `<issue no.>-<task name in all lowercase with words separated by dash>` when creating the branch name (Example: `100-sample-task`). Link this development branch to your task.
+2. Create a development branch based on the task. Use the format `<issue no.>-<task name in all lowercase with words separated by dash>` when creating the branch name (Example: `100-sample-task`). Link this development branch to your task. You can easily do this by going to your issue, go to the "Development" category, and choosing "Create a branch"
+
+<img width="850" alt="create_dev_branch" src="https://github.com/user-attachments/assets/e4572676-9158-45d8-915c-aa8b3f33d859">
+
 3. Make changes to the branch.
 4. Test your changes.
 5. When all is working, switch to the main branch and pull its changes.
