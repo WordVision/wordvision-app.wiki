@@ -1,9 +1,11 @@
 # PRJ-566-ZAA-Team-1 WIKI
 
-## Locating Project Credentials
+## Project Related
+
+### Locating Project Credentials
 Any important project credentials will be stored in `wordvision_credentials.txt` in our PRJ666 Team 1 folder
 
-## Task Workflow
+### Task Workflow
 
 Perform the following steps when working on an assigned task:
 
@@ -25,13 +27,15 @@ Perform the following steps when working on an assigned task:
 
 This ensures that everyone is able to track the the status of tasks and reduces the chance of merge conflicts. This also helps to ensure that code is peer-reviewed first before merging into the main branch. 
 
-## User Story Points reference
+### User Story Points reference
 - 1 - needs at least 1 day, max 2 days.
 - 3 - needs at least 2 days, max 3 days.
 - 5 - needs at least 3 days, max 4 days.
 - 8 - May take up a whole sprint or longer.
 
-## AWS CLI Setup
+## AWS Related
+
+### AWS CLI Setup
 
   - Install AWS CLI by following this guide [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
   - Once AWS CLI is installed, run `aws configure` to configure the cli with our wordvision credentials found in our `wordvision_credentials.txt`
@@ -44,7 +48,7 @@ This ensures that everyone is able to track the the status of tasks and reduces 
     ```
   - AWS CLI is now setup
 
-## How to login wordvision user via command-line
+### How to Login to WordVision via CLI
 
 If you want to test any of the authenticated endpoints, you need the id token for a logged-in user.
 In order to log into a user and get their tokens, you can run this command using the AWS CLI. (replace \<user email\> and \<password\> with the actual email and password) NOTE: AWS CLI must be setup before you can run this.
@@ -53,7 +57,7 @@ In order to log into a user and get their tokens, you can run this command using
 aws cognito-idp initiate-auth --auth-flow USER_PASSWORD_AUTH --client-id 5nlgr8qrqjocvvg9o2sfrqnr5r --auth-parameters USERNAME=<user email>,PASSWORD=<password>
 ```
 
-## Amazon Elastic Container Registry (ECR)
+### Amazon Elastic Container Registry (ECR)
 
 AWS ECR is a service that allows us to create public/private repositories where we can store our docker containers online; otherwise known as container registries.
 
