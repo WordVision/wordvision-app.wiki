@@ -6,10 +6,11 @@
 Any important project credentials will be stored in `wordvision_credentials.txt` or alternatively in `.env.txt` in our PRJ666 Team 1 folder.
 
 ### User Story Points reference
-- 1 pt - task needs at least 1 day, max 2 days.
-- 3 pts - task needs at least 2 days, max 3 days.
-- 5 pts - task needs at least 3 days, max 4 days.
-- 8 pts - task may take up a whole sprint or longer.
+Determining the points/estimates typically involves reviewing the number of tasks and how long it takes to accomplish a task.
+- 1 pt - story needs at least 1 day, max 2 days.
+- 3 pts - story needs at least 2 days, max 3 days.
+- 5 pts - story needs at least 3 days, max 4 days.
+- 8 pts - story may take up a whole sprint or longer.
 
 ### Task Workflow
 
