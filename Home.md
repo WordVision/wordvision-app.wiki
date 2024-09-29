@@ -3,7 +3,13 @@
 ## Project Related
 
 ### Locating Project Credentials
-Any important project credentials will be stored in `wordvision_credentials.txt` in our PRJ666 Team 1 folder
+Any important project credentials will be stored in `wordvision_credentials.txt` or alternatively in `.env.txt` in our PRJ666 Team 1 folder.
+
+### User Story Points reference
+- 1 pt - task needs at least 1 day, max 2 days.
+- 3 pts - task needs at least 2 days, max 3 days.
+- 5 pts - task needs at least 3 days, max 4 days.
+- 8 pts - task may take up a whole sprint or longer.
 
 ### Task Workflow
 
@@ -26,12 +32,6 @@ Perform the following steps when working on an assigned task:
 12. Once merged with no conflicts, delete the branch and move task to "Done"
 
 This ensures that everyone is able to track the the status of tasks and reduces the chance of merge conflicts. This also helps to ensure that code is peer-reviewed first before merging into the main branch. 
-
-### User Story Points reference
-- 1 - needs at least 1 day, max 2 days.
-- 3 - needs at least 2 days, max 3 days.
-- 5 - needs at least 3 days, max 4 days.
-- 8 - May take up a whole sprint or longer.
 
 ## AWS Related
 
