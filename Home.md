@@ -25,6 +25,12 @@ Perform the following steps when working on an assigned task:
 
 This ensures that everyone is able to track the the status of tasks and reduces the chance of merge conflicts. This also helps to ensure that code is peer-reviewed first before merging into the main branch. 
 
+## User Story Points reference
+- 1 - needs at least 1 day, max 2 days.
+- 3 - needs at least 2 days, max 3 days.
+- 5 - needs at least 3 days, max 4 days.
+- 8 - May take up a whole sprint or longer.
+
 ## AWS CLI Setup
 
   - Install AWS CLI by following this guide [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
